@@ -51,7 +51,7 @@ System prompt: [docs/system_prompt.md](docs/system_prompt.md)
 
 ## Project structure
 
-```
+
 sentinel/
 ├── README.md
 ├── .gitignore
@@ -60,7 +60,7 @@ sentinel/
 │   └── tools.md
 ├── data/        # synthetic incident scenarios (coming)
 └── src/         # agent code (coming)
-```
+
 
 ## Roadmap
 
